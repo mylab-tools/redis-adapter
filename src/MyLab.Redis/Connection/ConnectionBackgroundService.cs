@@ -1,7 +1,6 @@
 ﻿using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
-using MyLab.Log.Dsl;
+using MyLab.Log.Fluent;
 using MyLab.Redis.Abstractions;
 using MyLab.Redis.Options;
 using StackExchange.Redis;
@@ -13,10 +12,10 @@ namespace MyLab.Redis.Connection
         (
             IRedisConnectionStorageCore connectionStorageCore,
             IOptions<RedisOptions> opts, 
-            ILogger<ConnectionBackgroundService>? logger = null
+            IFluentLogger<ConnectionBackgroundService>? logger = null
         ) : IHostedService
     {
-        readonly IDslLogger? _log = logger?.Dsl();
+        readonly IFluentLogger? _log = logger;
         private IConnectionMultiplexer? _connectionMultiplexer;
 
         public async Task StartAsync(CancellationToken cancellationToken)
