@@ -4,6 +4,12 @@
 
 Формат лога изменений базируется на [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [2.2.0] - 2026-12-12
+
+### Изменено
+
+* Зависимость `MyLab.Log.Dsl` `3.7.5` заменена на `MyLab.Log` `4.0.1`. Фоновая служба подключения получает `IFluentLogger<ConnectionBackgroundService>` в конструкторе вместо `ILogger<>` и вызова `Dsl()`
+
 ## [2.1.0] - 2026-11-17
 
 ### Изменено

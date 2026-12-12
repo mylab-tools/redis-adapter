@@ -1,7 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using MyLab.Log;
-using MyLab.Log.XUnit;
 using MyLab.Redis;
 using MyLab.Redis.Abstractions;
 using Xunit.Abstractions;

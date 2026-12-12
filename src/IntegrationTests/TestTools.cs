@@ -1,9 +1,8 @@
 using System.Xml.Schema;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
 using Microsoft.VisualStudio.TestPlatform.Utilities;
-using MyLab.Log;
-using MyLab.Log.XUnit;
 using MyLab.Redis;
 using MyLab.Redis.Abstractions;
 using MyLab.Redis.Options;
@@ -88,6 +87,7 @@ namespace IntegrationTests
                         c.AddXUnit(output);
                     }
                 })
+                .AddFluentLoggger()
                 .AddRedis()
                 .ConfigureRedis(configureOptions);
 
