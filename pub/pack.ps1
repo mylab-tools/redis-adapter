@@ -1,1 +1,1 @@
-pubnuget.ps1 $args[0] "..\src\MyLab.Redis\MyLab.Redis.csproj" -BuildOnly
+pubnuget.ps1 $args[0] "..\src\MyLab.Redis\MyLab.Redis.csproj" -BuildOnly -Local
